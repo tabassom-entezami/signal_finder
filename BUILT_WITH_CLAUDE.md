@@ -1,5 +1,9 @@
 # How signal_finder is built with Claude Code
 
+The project also uses Codex. Both clients follow the same [working method](HOW_WE_WORK.md).
+The diagram and controls below describe the Claude Code setup. Each client needs
+its own checks before anyone can rely on its safeguards.
+
 This page explains how the project is developed with Claude Code, Anthropic's coding
 agent. It covers the working method and the safety layers. It does not include the
 prompts, role definitions, internal tooling or any research results.
@@ -100,15 +104,15 @@ habits into steps the model must follow. They trigger when the situation matches
 
 ## 2. The workflow
 
-1. **Brainstorm:** for any non-trivial change, explore intent and design first and ask
-   all open questions in one batch.
+1. **Brainstorm** before every task. Compare options, explain the trade-offs
+   and group open questions in one batch.
 2. **Plan:** write a plan with a checklist, the files to touch and the command that
    proves each step works. The plan waits for the owner's review.
 3. **Build:** work through the checklist and record what changed, where and why.
 4. **Review:** a fresh-context reviewer checks the diff, plus a security review where
    keys, money or external input are involved.
 
-Trivial work (a typo, one config value) skips the plan.
+For a one-line edit, keep the brainstorm and plan brief.
 
 ## 3. The agent team
 

@@ -13,6 +13,18 @@ A checklist, a checker or a register existing does not show that the system is r
 every important failure, or that the signals make money; the signal results are in [RESULTS.md](RESULTS.md).
 Where something below is a rule or an aim rather than a measured result, it says so.
 
+## How a change starts
+
+We start every task with a brainstorm, even for a small edit. We check existing
+evidence, compare options and explain the trade-offs. We group open questions
+so the owner can answer them together. The plan then lists affected files,
+possible failures and checks that would catch them.
+
+Work starts once the owner approves the plan and asks for implementation.
+We record which checks ran, what failed and what remains untested. We call a
+review independent only when someone other than the author performed it.
+This process applies to work with both Codex and Claude Code.
+
 ## 1. A real discussion: should some agents merge into one?
 
 **The question (founder):** "Is it better to mix some agents together into one agent? e.g. CTO can also be senior

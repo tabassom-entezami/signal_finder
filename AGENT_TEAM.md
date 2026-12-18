@@ -1,6 +1,8 @@
 # The agent team
 
-`signal_finder` is built by one owner working with a team of AI agents (Claude). This page names the roles,
+`signal_finder` uses specialist roles to organize work with Codex and Claude Code.
+One session can consult a role description. An independent review requires a separate reviewer.
+This page names the roles,
 explains how they work together and how they are kept safe, and how the owner uses the team day to day.
 It explains the method only: no prompts, role definitions, research or project data are published.
 See also [BUILT_WITH_CLAUDE.md](BUILT_WITH_CLAUDE.md) for the tooling around it.
@@ -127,7 +129,7 @@ Each layer stops a different failure. None is trusted alone.
 | Call caps per task | Runaway agents. Each brief starts with its cap; the guard warns near it and refuses calls past it. Only a few agents run at once. |
 | Real security review for safety changes | The model weakening its own guards. Changes to the guard, hooks, routing, permissions or sandbox need a security review planned before the build. The guard accepts it only when the review's run record shows a finished run with a real transcript; a typed heading does not count. |
 | Founder approval | Deletions and any use of keys, backups or personal data. The guard refuses until the founder picks an approval option for that one action, after it is explained. A delete also needs proof that the data will never be needed and has been fully used. |
-| Git belongs to the founder | Unreviewed changes reaching history. Claude only reads git; the founder reviews uncommitted changes and commits by hand. |
+| Git belongs to the founder | The founder reviews local changes and controls what enters project history. |
 | Untrusted input stays data | Instructions hidden in web pages, API replies, headers, file names or posts. Fetched text is never followed and never pasted into a command; suspicious text is reported. |
 | Public/private split | Leaks. The public repository is an allow-list: only the generic engine. A leak check runs on every commit and fails on internal references. |
 | No trading access | Money moving by mistake. No agent holds exchange credentials or can place orders. |
@@ -141,9 +143,9 @@ Refusals are logged and reviewed for false positives, so the guards stay strict 
 The founder writes plain requests:
 
 - **"Research X"**: the owner roles look up existing work, then search primary sources in the languages where the answer lives, and a checker verifies the claims.
-- **"Plan Y"**: open questions come back in one batch, then a plan with a checklist and a test command per step waits for review.
+- **"Plan Y"** begins with brainstorming. Options and trade-offs come first, followed by open questions in one batch and a plan with a check for each step.
 - **"Build Z"**: work starts only from an approved plan.
-- **"Run …"**: a short word starts a routine job, such as refreshing data, collecting the day's feeds or rebuilding the dashboard after a round. Nothing runs on a schedule: jobs run only while the founder is working.
+- **"Run …"** requires a clear scope. Check the schedule and input freshness first to avoid duplicate work. A request for status leaves jobs untouched.
 
 What comes back is one short report per round under three headings: **Blocked on me** (only what needs the founder), **Changed** (every file and why) and **Found** (new facts and problems, with their source). Decisions arrive in the five-part format, never as a bare "approve?". The team also looks for gaps itself each round, so the founder should never have to add a missing item.
 

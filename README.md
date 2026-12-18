@@ -134,7 +134,7 @@ These are research data predictions for our research, not trading advice or sign
 - [RESULTS.md](RESULTS.md): the first out-of-sample test, a FAIL, reported in full
 - [ROADMAP.md](ROADMAP.md): where the project stands, what comes next and the hours spent so far
 - [ARCHITECTURE.md](ARCHITECTURE.md): how the system fits together and which parts are public
-- [HOW_WE_USE_AI.md](HOW_WE_USE_AI.md): the role of Claude in the product
+- [HOW_WE_USE_AI.md](HOW_WE_USE_AI.md) explains the proposed product AI and how it differs from development tools.
 - [BUILT_WITH_CLAUDE.md](BUILT_WITH_CLAUDE.md): how the project is built with Claude Code
 - [AGENT_TEAM.md](AGENT_TEAM.md): the agent team by name, how they work together, their safety rules and how the owner uses them
 - [HOW_WE_WORK.md](HOW_WE_WORK.md): a real agent discussion (shortened), how findings, risks and data are kept
@@ -142,8 +142,8 @@ These are research data predictions for our research, not trading advice or sign
 
 ## How this was built: an AI agent team
 
-The project is built by one founder working with a team of about thirty specialist AI agents (Claude), each
-with one role and a written standard to work to:
+The founder uses Codex and Claude Code for development. Work begins with
+brainstorming and an approved plan. The following specialist roles guide the work.
 
 - **Quant research and development:** strategy research, quant development, portfolio allocation, validation.
 - **Data:** data engineering and data-source research.
@@ -163,9 +163,8 @@ How work gets decided:
 Safety layers around the agents:
 
 - An operating-system sandbox limits what any command can read, write or reach on the network.
-- A guard checks every agent action before it runs. It blocks network and secret access, enforces a tool-call
-  budget per task, and lets changes to the safety controls through only after a security review or the
-  founder's approval.
+- Each client has its own safeguards. We check which controls are active before
+  relying on them and pause protected work when enforcement is uncertain.
 - Only the founder writes to git.
 
 The agents' prompts, discussions, decision records and research stay private. This section describes how they

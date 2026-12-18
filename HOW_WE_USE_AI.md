@@ -4,6 +4,13 @@ This page explains the role a large language model (Claude, by Anthropic) plays 
 product. It describes principles only. It does not describe a trading strategy, its
 parameters, its test results or when anything goes live.
 
+## Development and product use
+
+The project uses Codex and Claude Code for development tasks such as planning,
+writing tests and reviewing changes. A development session does not run inside
+the signal engine. The [working method](HOW_WE_WORK.md) explains how proposed
+changes are checked. The rest of this page describes a proposed product feature.
+
 ## The short version
 
 Deterministic code does the maths. In the design below, Claude reviews a finished candidate and gives a
